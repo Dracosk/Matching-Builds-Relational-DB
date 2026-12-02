@@ -9,7 +9,7 @@ El repositorio incluye el esquema y una carga de ejemplo con 10 tablas. Permite 
 ## Autores
 
 - Benjamin Ramos
-- [@rvvnald](https://github.com/rvvnald)
+- [Ronald Villaman (@rvvnald)](https://github.com/rvvnald)
 - [Joaquin Mansilla (@Dracosk)](https://github.com/Dracosk)
 - Giovanni Quezada
 
