@@ -9,7 +9,7 @@ The repository contains a schema and sample data for 10 tables. You can query re
 ## Authors
 
 - Benjamin Ramos
-- [@rvvnald](https://github.com/rvvnald)
+- [Ronald Villaman (@rvvnald)](https://github.com/rvvnald)
 - [Joaquin Mansilla (@Dracosk)](https://github.com/Dracosk)
 - Giovanni Quezada
 
